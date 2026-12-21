@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dein erster Redaktionsskill · LiftCode</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2ea;color:#1a1915;font:17px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header div{max-width:870px;margin:auto;padding:0 6%}header{background:#1a1915;color:#f5f2ea;padding:20px 0}header div{display:flex;align-items:center;justify-content:space-between;gap:14px}header b{font-size:23px;letter-spacing:-.7px}small,header span,.n{font:600 12px/1.5 monospace;letter-spacing:.06em;text-transform:uppercase}header span{color:#c6f043}main{padding-top:38px;padding-bottom:60px}h1{font-size:clamp(34px,6vw,51px);line-height:1.04;letter-spacing:-.05em;margin:8px 0 16px}h2{font-size:24px;line-height:1.2;letter-spacing:-.04em;margin:40px 0 12px}p{margin:10px 0 18px}.n{display:inline-block;background:#c6f043;padding:3px 7px;margin-right:8px;vertical-align:3px;color:#1a1915}a{color:inherit;text-underline-offset:3px}code{overflow-wrap:anywhere}pre{padding:18px 22px;background:#232420;color:#fbfaf1;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px;font:14px/1.55 ui-monospace,Menlo,monospace}textarea{width:100%;font:16px/1.5 inherit;font-family:inherit;font-size:16px;line-height:1.5;color:inherit;padding:15px;min-height:110px;border:1px solid #878479;background:#fffef9;border-radius:6px;resize:vertical}button{padding:13px 20px;font:600 16px inherit;font-family:inherit;font-size:16px;font-weight:650;border-radius:30px;background:#c6f043;color:#1a1915;cursor:pointer;border:1px solid #1a1915;margin:6px 6px 4px 0}button+button{background:transparent}summary{cursor:pointer;padding:15px 0;font-weight:600}details{margin-top:16px;border-block:1px solid #ccc9bc}label{display:block;font-weight:600;margin-bottom:8px}#meldung{font-size:15px;min-height:1.4em}small{color:#615e53}li{margin:12px 0}
+</style>
+<header><div><b>LiftCode</b><span>KI-Wissen · Übung 02</span></div></header>
+<main>
+<small>artikel-einstieg / SKILL.md</small>
+<h1>Deine erste Redaktionsregel</h1>
+<p>Dein Skill soll aus Notizen einen Blogeinstieg schreiben und dem Autor eine Frage stellen. In der Schreibprobe für LiftCode ging es um ein erfundenes Foto. Ein digitaler Bilderrahmen schneidet oben ein Stück vom Hut ab. Ob Tim das selbst erlebt hat, stand in keiner Notiz.</p>
+<h2><span class="n">01</span>Die Rückfrage aus der Schreibprobe</h2>
+<blockquote style="margin:12px 0 20px;border-left:4px solid #9dbb3b;padding-left:17px;font-size:21px;font-weight:550">„Tim, bei welchem Foto ist dir der Ausschnitt zum ersten Mal aufgefallen?“</blockquote>
+<p>Die KI fragt schon nach dem Foto. Welche Frage müsste sie zuerst stellen? Und was dürfte sie fragen, wenn Tim von einem eigenen Versuch erzählt hat?</p>
+<h2><span class="n">02</span>Ergänze die Startfassung</h2>
+<pre id="anfang">---
+name: artikel-einstieg
+description: Schreibt einen kurzen Einstieg aus Notizen für einen Blogartikel. Für neue Einstiege, nicht für ein reines Korrektorat.
+---
+
+Schreibe aus den Notizen einen Einstieg mit höchstens 60 Wörtern.
+Beginne mit einem sichtbaren Detail. Sprich den Leser mit du an.
+Formuliere einen Vorschlag in der Ich-Form.
+Ergänze unter „Rückfrage“ eine persönliche Frage an den Autor.</pre>
+<label for="zusatz">Schreib eine Regel, die beide Fälle abdeckt.</label>
+<textarea spellcheck="true" rows="3" id="zusatz" placeholder="Schreib deine eigene Regel hier hinein."></textarea>
+<div><button id="sichern" type="button">SKILL.md speichern</button><button type="button" id="ansehen">Vorschau</button></div>
+<p role="status" id="meldung">Der Editor arbeitet lokal. Er führt keine KI aus.</p>
+<pre id="vorschau" hidden></pre>
+<details><summary>Mit der Musterlösung vergleichen</summary><pre>Frage bei fehlender Erfahrung offen, ob es sie überhaupt gibt.
+Ist sie belegt, frage nur nach einem noch offenen Detail.
+Behandle erfundene Beispiele auch in der Frage als erfunden.</pre><p>„Ist dir das selbst schon mal passiert?“ klärt, ob Tim eine eigene Erfahrung beisteuern kann. Bei einem Nein bleibt das Foto ein ausgedachtes Beispiel. Nach einem Ja passt die Frage „Bei welchem Foto?“. Hat Tim schon vom eigenen Versuch erzählt, kann die KI direkt nach einem Detail fragen.</p></details>
+<h2><span class="n">03</span>Probier deine Datei aus</h2>
+<p>Erstelle einen neuen Projektordner. Lege darin die passende Ordnerfolge an und speichere deine Datei am Ende des Pfads. Verwende nur eine Fassung pro Projekt und prüfe den Dateinamen nach dem Download.</p>
+<ul><li>Codex CLI<br><code>.agents/skills/artikel-einstieg/SKILL.md</code></li><li>Claude Code<br><code>.claude/skills/artikel-einstieg/SKILL.md</code></li></ul>
+<p>Starte dein eingerichtetes Werkzeug im Projektordner. Die ersten beiden Aufträge in <a href="PROMPTS.md">PROMPTS.md</a> beginnst du mit <code>$artikel-einstieg</code> in Codex CLI oder <code>/artikel-einstieg</code> in Claude Code. Vergleiche die Fragen mit den Angaben im Auftrag. Für einen frischen Versuch verwendest du eine neue Unterhaltung.</p>
+<p><a href="ARBEITSBLATT.md">Arbeitsblatt</a> · <a href="README.md">Anleitung</a> · <a href="loesung/README.md">Auswertung</a></p>
+<noscript>Zum Bearbeiten ohne JavaScript öffne die Datei start/artikel-einstieg/SKILL.md in einem Texteditor.</noscript>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const text=()=>[$('anfang').textContent.trim(),$('zusatz').value.trim()].filter(Boolean).join(String.fromCharCode(10,10))+String.fromCharCode(10)
+$('ansehen').onclick=()=>{$('vorschau').hidden=!$('vorschau').hidden;$('vorschau').textContent=text();$('ansehen').textContent=$('vorschau').hidden?'Vorschau':'Vorschau schließen'}
+$('zusatz').oninput=()=>{$('vorschau').textContent=text();$('meldung').textContent='Speichere deine Datei, bevor du dieses Fenster schließt.'}
+$('sichern').onclick=()=>{
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([text()],{type:'text/markdown;charset=utf-8'}))
+ link.download='SKILL.md'
+ document.body.append(link);link.click();link.remove()
+ setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+ $('meldung').textContent='Download angefordert. Prüfe, ob deine Datei genau SKILL.md heißt.'
+}
+</script>
+</html>
