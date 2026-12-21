@@ -1,12 +1,12 @@
 # Dein erster KI-Skill · Vom Beispiel zur eigenen Regel
 
-**LiftCode · KI-Wissen 02 · Übungsstand 1.1**
+**LiftCode · KI-Wissen 02 · Übungsstand 1.1.1**
 
 Eine KI soll aus ein paar Notizen einen Blogeinstieg schreiben und dem Autor eine Frage stellen. Wie bringst du ihr bei, zwischen einem ausgedachten Beispiel und einer eigenen Erfahrung zu unterscheiden?
 
 Mit dem kleinen Redaktionsskill `artikel-einstieg` schreibst du deine erste eigene `SKILL.md`. Du kannst die Datei ohne Anmeldung im Browser erstellen und anschließend mit Codex CLI oder Claude Code ausprobieren.
 
-**[Übung als ZIP herunterladen (v1.1.0)](https://github.com/T010594/liftcode-ki-skill/archive/refs/tags/v1.1.0.zip)** · [Startfassung](start/artikel-einstieg/SKILL.md) · [Vier Prompts](PROMPTS.md) · [Arbeitsblatt](ARBEITSBLATT.md)
+**[Übung als ZIP herunterladen (v1.1.0)](https://github.com/T010594/liftcode-ki-skill/archive/refs/tags/v1.1.1.zip)** · [Startfassung](start/artikel-einstieg/SKILL.md) · [Vier Prompts](PROMPTS.md) · [Arbeitsblatt](ARBEITSBLATT.md)
 
 ## So startest du
 
@@ -30,3 +30,11 @@ Für einen KI-Durchlauf brauchst du ein eingerichtetes Werkzeug mit passendem Zu
 5. Vergleiche mit der [Auswertung](loesung/README.md). Für einen Neustart nimm eine frische Kopie aus `start`. Entferne nach der Übung nur deine neu angelegte Skill-Kopie, falls du sie nicht mehr brauchst.
 
 Das Paket enthält eine eigenständige Lernfassung. Die Anleitung folgt dem [Agent-Skills-Format](https://agentskills.io/specification). Stand der Übung ist der 21. Dezember 2026.
+
+## Darf ich das für meine eigenen Projekte verwenden?
+
+Ja, ausdrücklich sogar! Du darfst dieses Übungsprojekt herunterladen, verändern, weitergeben und für deine eigenen privaten oder kommerziellen Projekte verwenden.
+
+Für alle Dateien in diesem Repository gilt die [MIT-Lizenz](LICENSE). Dazu gehören auch der Editor, beide Skill-Vorlagen, die Prompts und das Arbeitsblatt. Wenn du das Projekt oder wesentliche Teile davon übernimmst, behalte den Copyright-Hinweis und den Lizenztext bei. Am einfachsten kopierst du dafür die Datei `LICENSE` mit.
+
+Wenn daraus etwas Spannendes entsteht, freue ich mich, davon zu erfahren!
